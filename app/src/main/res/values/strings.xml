@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">На телевизор</string>
+    <string name="no_tv">Телевизор не выбран</string>
+    <string name="hint_same_wifi">Телефон и ТВ должны быть в одной Wi‑Fi сети</string>
+    <string name="search_tv">Найти телевизор</string>
+    <string name="searching">Ищу телевизоры…</string>
+    <string name="pick_media">Выбрать фото и видео</string>
+    <string name="empty_hint">Выберите фото или видео, затем нажмите на любое — оно появится на телевизоре.\n\nМожно также нажать «Поделиться» в Галерее и выбрать «На телевизор».</string>
+    <string name="slideshow_on">Слайд‑шоу</string>
+    <string name="slideshow_off">Стоп слайд‑шоу</string>
+</resources>

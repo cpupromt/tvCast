@@ -1,0 +1,43 @@
+<resources>
+    <color name="bg">#FF101318</color>
+    <color name="card">#FF1B2029</color>
+    <color name="text">#FFF2F4F8</color>
+    <color name="text2">#FF9AA3B2</color>
+    <color name="accent">#FF4F8CFF</color>
+
+    <style name="Theme.TvCast" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/accent</item>
+        <item name="colorOnPrimary">#FFFFFFFF</item>
+        <item name="colorSecondaryContainer">#FF26324A</item>
+        <item name="colorOnSecondaryContainer">#FFDCE6FF</item>
+        <item name="android:windowBackground">@color/bg</item>
+        <item name="android:statusBarColor">@color/bg</item>
+        <item name="android:navigationBarColor">@color/card</item>
+    </style>
+
+    <style name="Title">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textColor">@color/text</item>
+        <item name="android:textSize">20sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="Hint">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">6dp</item>
+        <item name="android:textColor">@color/text2</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+
+    <style name="RemoteBtn"parent="Widget.Material3.Button.TonalButton">
+        <item name="android:layout_width">64dp</item>
+        <item name="android:layout_height">52dp</item>
+        <item name="android:layout_marginHorizontal">4dp</item>
+        <item name="android:textSize">20sp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:padding">0dp</item>
+    </style>
+</resources>

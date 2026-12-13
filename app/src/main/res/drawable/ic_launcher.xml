@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Иконка: экран телевизора с треугольником «воспроизвести» -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path android:fillColor="#FF4F8CFF"
+        android:pathData="M54,0a54,54 0,1 1,0 108a54,54 0,1 1,0 -108z" />
+    <path android:fillColor="#FFFFFFFF"
+        android:pathData="M26,32h56a4,4 0,0 1,4 4v32a4,4 0,0 1,-4 4h-56a4,4 0,0 1,-4 -4v-32a4,4 0,0 1,4 -4z" />
+    <path android:fillColor="#FF4F8CFF"
+        android:pathData="M48,42l14,10l-14,10z" />
+    <path android:fillColor="#FFFFFFFF"
+        android:pathData="M42,76h24v4h-24z" />
+</vector>

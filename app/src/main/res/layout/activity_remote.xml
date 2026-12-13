@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg"
+    android:fillViewport="true"
+    android:fitsSystemWindows="true">
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp">
+
+        <!-- Шаг 1: выбор марки -->
+        <LinearLayout
+            android:id="@+id/paneBrands"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <TextView
+                style="@style/Title"
+                android:text="Марка телевизора" />
+
+            <TextView
+                style="@style/Hint"
+                android:text="Дальше проверим коды по очереди: вы нажимаете кнопку, а затем говорите, отреагировал ли телевизор." />
+
+            <LinearLayout
+                android:id="@+id/brandList"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:orientation="vertical" />
+        </LinearLayout>
+
+        <!-- Шаг 2: проверка кодов -->
+        <LinearLayout
+            android:id="@+id/paneTest"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <TextView
+                android:id="@+id/testStep"
+                style="@style/Hint"
+                android:layout_gravity="center_horizontal" />
+
+            <TextView
+                android:id="@+id/testText"
+                style="@style/Title"
+                android:layout_marginTop="12dp"
+                android:gravity="center" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/testKey"
+                android:layout_width="120dp"
+                android:layout_height="120dp"
+                android:layout_marginTop="28dp"
+                android:insetTop="0dp"
+                android:insetBottom="0dp"
+                android:textSize="40sp"
+                app:cornerRadius="60dp"
+                xmlns:app="http://schemas.android.com/apk/res-auto" />
+
+            <TextView
+                android:id="@+id/testQuestion"
+                style="@style/Title"
+                android:layout_marginTop="28dp"
+                android:gravity="center"
+                android:text="Телевизор отреагировал?"
+                android:visibility="invisible" />
+
+            <LinearLayout
+                android:id="@+id/answerRow"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:orientation="horizontal"
+                android:visibility="invisible">
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnNo"
+                    style="@style/Widget.Material3.Button.OutlinedButton"
+                    android:layout_width="0dp"
+                    android:layout_height="56dp"
+                    android:layout_marginEnd="6dp"
+                    android:layout_weight="1"
+                    android:text="Нет" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnYes"
+                    android:layout_width="0dp"
+                    android:layout_height="56dp"
+                    android:layout_marginStart="6dp"
+                    android:layout_weight="1"
+                    android:text="Да" />
+            </LinearLayout>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnPowerBack"
+                style="@style/Widget.Material3.Button.TextButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="⏻  Включить телевизор обратно"
+                android:visibility="gone" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnTestCancel"
+                style="@style/Widget.Material3.Button.TextButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="Выбрать другую марку" />
+        </LinearLayout>
+
+        <!-- Шаг 3: пульт -->
+        <LinearLayout
+            android:id="@+id/paneRemote"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/remoteTitle"
+                    style="@style/Title"
+                    android:layout_width="0dp"
+                    android:layout_weight="1" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnReset"
+                    style="@style/Widget.Material3.Button.TextButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Настроить заново" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/keys"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:orientation="vertical" />
+        </LinearLayout>
+
+        <!-- Нет ИК‑порта -->
+        <TextView
+            android:id="@+id/noIr"
+            style="@style/Title"
+            android:layout_marginTop="80dp"
+            android:gravity="center"
+            android:text="В этом телефоне не найден ИК‑передатчик.\n\nФото и видео можно показывать по Wi‑Fi на главном экране."
+            android:visibility="gone" />
+    </FrameLayout>
+</ScrollView>
