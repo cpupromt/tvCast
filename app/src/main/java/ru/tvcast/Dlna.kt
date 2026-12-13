@@ -38,7 +38,7 @@ object Dlna {
         val lock = wifi.createMulticastLock("tvcast-ssdp").apply { setReferenceCounted(false); acquire() }
         val locations = linkedSetOf<String>()
         try {
-            DatagramSocket(null).use { socket ->
+            DatagramSocket(null as java.net.SocketAddress?).use { socket ->
                 socket.reuseAddress = true
                 socket.bind(InetSocketAddress(0))
                 socket.soTimeout = 500

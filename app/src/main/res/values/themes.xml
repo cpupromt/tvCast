@@ -31,7 +31,7 @@
         <item name="android:textSize">14sp</item>
     </style>
 
-    <style name="RemoteBtn"parent="Widget.Material3.Button.TonalButton">
+    <style name="RemoteBtn" parent="Widget.Material3.Button.TonalButton">
         <item name="android:layout_width">64dp</item>
         <item name="android:layout_height">52dp</item>
         <item name="android:layout_marginHorizontal">4dp</item>
